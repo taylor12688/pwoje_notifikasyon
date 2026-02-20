@@ -221,7 +221,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
     await flutterLocalNotificationsPlugin.show(
       6,
-      "Notifikasyon Silansye 🔇",
+      "Notifikasyon Silansye",
       "Notifikasyon sa a parèt san son ni vibrasyon.",
       const NotificationDetails(
         android: androidDetails,
